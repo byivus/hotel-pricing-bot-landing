@@ -23,4 +23,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://byivus.github.io/hotel-pricing-bot-landing/sitemap.xml
+Sitemap: https://hotelpricingbot.com/sitemap.xml

@@ -13,16 +13,16 @@
   <title>Hotel Pricing Bot — Telegram-бот для расчёта стоимости проживания</title>
   <meta name="description" content="Telegram-бот для мгновенного расчёта стоимости проживания в отеле. AI понимает свободный текст, считает по сезонам и выходным. Соответствие 152-ФЗ. Попробуйте бесплатно.">
   <meta name="keywords" content="Telegram бот для отеля, расчёт стоимости номера, бот для бронирования, автоматизация отеля, AI бот гостиница">
-  <meta name="author" content="TASolution">
+  <meta name="author" content="Точка Автоматизации">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://byivus.github.io/hotel-pricing-bot-landing/">
+  <link rel="canonical" href="https://hotelpricingbot.com/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://byivus.github.io/hotel-pricing-bot-landing/">
+  <meta property="og:url" content="https://hotelpricingbot.com/">
   <meta property="og:title" content="Hotel Pricing Bot — Telegram-бот для расчёта стоимости проживания">
   <meta property="og:description" content="Гость пишет свободным текстом — бот считает стоимость за 3 секунды. AI, сезонность, 152-ФЗ. Для отелей, апартаментов, санаториев.">
-  <meta property="og:image" content="https://byivus.github.io/hotel-pricing-bot-landing/og-image.png">
+  <meta property="og:image" content="https://hotelpricingbot.com/og-image.png">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="Hotel Pricing Bot">
 
@@ -30,9 +30,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Hotel Pricing Bot — расчёт стоимости в Telegram">
   <meta name="twitter:description" content="AI-бот для отелей: гость пишет текстом, получает цены за 3 сек.">
-  <meta name="twitter:image" content="https://byivus.github.io/hotel-pricing-bot-landing/og-image.png">
+  <meta name="twitter:image" content="https://hotelpricingbot.com/og-image.png">
 
-  <!-- JSON-LD Structured Data -->
+  <!-- JSON-LD Structured Data (вопросы и ответы совпадают с видимым разделом «Частые вопросы») -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -52,8 +52,8 @@
         "url": "https://t.me/tarate_bot",
         "author": {
           "@type": "Organization",
-          "name": "TASolution",
-          "url": "https://tasolution.ru"
+          "name": "Точка Автоматизации",
+          "url": "https://point-a.ru"
         }
       },
       {
@@ -64,7 +64,15 @@
             "name": "Как работает бот?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Гость пишет запрос свободным текстом. LLM автоматически извлекает параметры и передаёт их в движок расчёта стоимости. Бот возвращает таблицу цен по всем доступным категориям номеров в течение 3–5 секунд."
+              "text": "Гость пишет запрос свободным текстом: «Хочу номер с 15 по 20 июля для двоих взрослых и ребёнка». LLM автоматически извлекает параметры и передаёт их в движок расчёта стоимости. Бот возвращает таблицу цен по всем доступным категориям номеров в течение 3–5 секунд."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Какие мессенджеры поддерживаются?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Сейчас бот работает в Telegram. В ближайших планах — подключение других мессенджеров и интеграция с PMS-системами для автоматической синхронизации тарифов."
             }
           },
           {
@@ -72,7 +80,7 @@
             "name": "Соответствует ли бот требованиям 152-ФЗ?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Да. Встроенный consent flow запрашивает явное согласие гостя на обработку персональных данных до начала любого расчёта."
+              "text": "Да. Встроенный consent flow запрашивает явное согласие гостя на обработку персональных данных до начала любого расчёта. Все данные хранятся в соответствии с требованиями российского законодательства."
             }
           },
           {
@@ -80,7 +88,15 @@
             "name": "Как учитывается сезонность?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Бот делает посуточный расчёт: каждые сутки считаются по тарифу, действующему в этот день. Пятница и суббота автоматически считаются выходными с повышенным тарифом."
+              "text": "Бот делает посуточный расчёт: каждые сутки считаются по тарифу, действующему в этот день. Если период бронирования захватывает несколько ценовых сезонов — стоимость каждого дня рассчитывается отдельно. Пятница и суббота автоматически считаются выходными с повышенным тарифом."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Что такое guard service?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Это фильтр нецелевых запросов. Если гость пишет что-то не связанное с расчётом стоимости проживания (погода, рецепты, общие вопросы), бот вежливо сообщает о своей специализации и предлагает вернуться к теме бронирования."
             }
           },
           {
@@ -88,7 +104,15 @@
             "name": "Как подключить бот к своему отелю?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Свяжитесь с нами через сайт tasolution.ru. Среднее время внедрения — от нескольких дней."
+              "text": "Свяжитесь с нами через сайт point-a.ru. Мы настраиваем бот под ваши категории номеров, тарифную сетку и сезонность. Среднее время внедрения — от нескольких дней."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Что если гостей больше, чем вмещает один номер?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Бот автоматически определит, что один номер не подойдёт, и предложит варианты размещения в нескольких номерах. Гость может выбрать готовый вариант или собрать набор номеров самостоятельно — поэтапно добавляя категории в корзину."
             }
           }
         ]
@@ -97,52 +121,82 @@
   }
   </script>
 
+  <!-- Google Fonts: фирменный шрифт «Точки Автоматизации» -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <style>
     /* ===== RESET & BASE ===== */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    /* Фирменный стиль point-a.ru: Rubik, тёмный #1A1A1C, «бумага» #F5F3EF, акцент #F0431A */
     :root {
-      --primary: #2563EB;
-      --primary-dark: #1D4ED8;
-      --primary-light: #DBEAFE;
-      --accent: #7C3AED;
-      --accent-light: #EDE9FE;
-      --success: #059669;
-      --bg: #F8FAFC;
-      --bg-white: #FFFFFF;
-      --text: #1E293B;
-      --text-muted: #64748B;
-      --text-light: #94A3B8;
-      --border: #E2E8F0;
-      --shadow-sm: 0 1px 3px rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.06);
-      --shadow-md: 0 4px 6px rgba(0,0,0,.07), 0 2px 4px rgba(0,0,0,.06);
-      --shadow-lg: 0 10px 15px rgba(0,0,0,.1), 0 4px 6px rgba(0,0,0,.05);
-      --shadow-xl: 0 20px 25px rgba(0,0,0,.1), 0 10px 10px rgba(0,0,0,.04);
-      --radius: 12px;
-      --radius-lg: 20px;
-      --transition: 0.3s ease;
+      --ink: #1A1A1C;
+      --paper: #F5F3EF;
+      --accent: #F0431A;
+      --accent-hover: #D8380F;
+      --accent-soft: rgba(240,67,26,.1);
+      --muted: rgba(26,26,28,.64);
+      --line: rgba(26,26,28,.12);
+      --white: #FFFFFF;
+      --on-dark: #F5F3EF;
+      --on-dark-muted: rgba(245,243,239,.64);
+      --on-dark-line: rgba(245,243,239,.16);
+      --radius: 16px;
+      --radius-card: 16px 16px 16px 48px;
+      --radius-btn: 12px;
+      --transition: 0.2s ease;
     }
     html { scroll-behavior: smooth; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
+      font-family: 'Rubik', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+      background: var(--white);
+      color: var(--ink);
+      line-height: 1.55;
       overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
     }
     img { max-width: 100%; height: auto; }
-    a { color: var(--primary); text-decoration: none; }
+    a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
+    button, input, textarea { font-family: inherit; }
+    [hidden] { display: none !important; }
+    .sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
 
     /* ===== TYPOGRAPHY ===== */
-    h1, h2, h3, h4 { line-height: 1.2; font-weight: 700; }
-    h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
-    h2 { font-size: clamp(1.5rem, 3.5vw, 2.5rem); }
-    h3 { font-size: clamp(1.1rem, 2.5vw, 1.4rem); }
-    p { color: var(--text-muted); }
+    h1, h2, h3, h4 { line-height: 1.15; font-weight: 600; }
+    h1 { font-size: clamp(2.1rem, 4vw, 3rem); line-height: 1.08; letter-spacing: -1px; text-wrap: balance; }
+    h2 { font-size: clamp(1.75rem, 3.6vw, 2.75rem); line-height: 1.1; letter-spacing: -.8px; }
+    h3 { font-size: clamp(1.05rem, 2vw, 1.15rem); letter-spacing: -.2px; }
+    p { color: var(--muted); }
+    /* Точка в конце заголовков — как на основном сайте */
+    /* Точка в конце заголовка — круглая, как в логотипе и на point-a.ru: знак «.» шрифта Rubik квадратный, поэтому он
+       сделан невидимым (место держит), а поверх нарисован круг того же цвета. .135em — середина знака по ширине,
+       .935em — базовая линия строки, .2em — диаметр (в долях кегля заголовка). */
+    .h-dot { font: inherit; letter-spacing: inherit; color: var(--accent); position: relative; -webkit-text-fill-color: transparent; }
+    .h-dot::after { content: ''; position: absolute; left: calc(.135em - .1em); top: calc(.935em - .2em); width: .2em; height: .2em; border-radius: 50%; background: currentColor; }
+    @media (forced-colors: active) { .h-dot { -webkit-text-fill-color: currentColor; } .h-dot::after { display: none; } }
+
+    /* Линейные значки (один набор на всю страницу) */
+    .ico {
+      width: 22px; height: 22px;
+      fill: none; stroke: currentColor;
+      stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+    .icon-chip {
+      width: 44px; height: 44px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      margin-bottom: 18px;
+    }
 
     /* ===== LAYOUT ===== */
     .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
-    section { padding: 80px 0; }
+    section { padding: 88px 0; }
 
     /* ===== ANIMATIONS ===== */
     @keyframes fadeInUp {
@@ -158,18 +212,9 @@
       50% { transform: translateY(-10px); }
     }
     @keyframes pulse-ring {
-      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37,99,235,.4); }
-      70% { transform: scale(1); box-shadow: 0 0 0 15px rgba(37,99,235,0); }
-      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37,99,235,0); }
-    }
-    @keyframes gradient-shift {
-      0% { background-position: 0% 50%; }
-      50% { background-position: 100% 50%; }
-      100% { background-position: 0% 50%; }
-    }
-    @keyframes typing {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0; }
+      0% { box-shadow: 0 0 0 0 rgba(240,67,26,.4); }
+      70% { box-shadow: 0 0 0 10px rgba(240,67,26,0); }
+      100% { box-shadow: 0 0 0 0 rgba(240,67,26,0); }
     }
 
     .reveal {
@@ -189,133 +234,119 @@
     /* ===== NAVBAR ===== */
     .navbar {
       position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-      background: rgba(255,255,255,.92);
+      background: rgba(255,255,255,.96);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-      transition: var(--transition);
+      border-bottom: 1px solid var(--line);
+      transition: box-shadow var(--transition);
     }
-    .navbar.scrolled { box-shadow: var(--shadow-md); }
+    .navbar.scrolled { box-shadow: 0 4px 16px rgba(26,26,28,.06); }
     .nav-inner {
       display: flex; align-items: center; justify-content: space-between;
-      padding: 14px 20px; max-width: 1140px; margin: 0 auto;
+      height: 72px; padding: 0 20px; max-width: 1140px; margin: 0 auto;
     }
     .nav-logo {
       display: flex; align-items: center; gap: 10px;
-      font-weight: 700; font-size: 1.1rem; color: var(--text);
+      font-weight: 600; font-size: 1.15rem; letter-spacing: -.3px; color: var(--ink);
       text-decoration: none;
     }
-    .nav-logo .logo-icon {
-      width: 36px; height: 36px; border-radius: 8px;
-      background: linear-gradient(135deg, var(--primary), var(--accent));
-      display: flex; align-items: center; justify-content: center;
-      font-size: 18px; flex-shrink: 0;
-    }
-    .nav-links { display: flex; gap: 28px; list-style: none; }
+    .nav-logo:hover { text-decoration: none; }
+    .nav-logo img { display: block; width: 44px; height: 44px; flex-shrink: 0; }
+    .nav-links { display: flex; align-items: center; gap: 28px; list-style: none; }
     .nav-links a {
-      font-size: .9rem; color: var(--text-muted); font-weight: 500;
+      font-size: .9rem; color: var(--ink); font-weight: 500;
       transition: color var(--transition);
     }
-    .nav-links a:hover { color: var(--primary); text-decoration: none; }
+    .nav-links a:hover { color: var(--accent); text-decoration: none; }
     .nav-cta {
-      background: var(--primary);
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 42px;
+      background: var(--accent);
       color: #fff !important;
-      padding: 8px 20px;
-      border-radius: 8px;
-      font-weight: 600 !important;
-      transition: background var(--transition), transform var(--transition) !important;
+      padding: 0 20px;
+      border-radius: var(--radius-btn);
+      transition: background var(--transition) !important;
     }
-    .nav-cta:hover { background: var(--primary-dark) !important; transform: translateY(-1px); text-decoration: none !important; }
+    .nav-cta:hover { background: var(--accent-hover) !important; text-decoration: none !important; }
     .nav-mobile-btn {
       display: none; background: none; border: none; cursor: pointer;
-      color: var(--text); padding: 4px;
+      color: var(--ink); padding: 4px;
     }
     @media (max-width: 768px) {
+      .nav-inner { height: 64px; }
       .nav-links { display: none; }
       .nav-links.open {
-        display: flex; flex-direction: column; gap: 0;
+        display: flex; flex-direction: column; align-items: stretch; gap: 0;
         position: absolute; top: 100%; left: 0; right: 0;
-        background: #fff; border-top: 1px solid var(--border);
-        padding: 12px 0; box-shadow: var(--shadow-lg);
+        background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+        padding: 12px 0 16px;
       }
-      .nav-links.open a { padding: 12px 20px; display: block; }
+      .nav-links.open a { padding: 12px 20px; display: block; font-size: 1rem; }
+      .nav-links.open .nav-cta { display: flex; min-height: 50px; margin: 8px 20px 0; padding: 0 20px; }
       .nav-mobile-btn { display: block; }
     }
 
-    /* ===== HERO ===== */
-    .hero {
-      min-height: 100vh; padding: 120px 0 80px;
-      display: flex; align-items: center;
-      background: linear-gradient(135deg, #EFF6FF 0%, #F0F4FF 40%, #F5F3FF 100%);
-      position: relative; overflow: hidden;
+    /* ===== BUTTONS ===== */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      min-height: 50px; padding: 0 26px; border-radius: var(--radius-btn);
+      font-size: 1rem; font-weight: 500; line-height: 1.2; cursor: pointer;
+      transition: background var(--transition), border-color var(--transition), color var(--transition);
+      text-decoration: none;
+      border: 1px solid transparent;
     }
-    .hero::before {
-      content: ''; position: absolute; inset: 0;
-      background: radial-gradient(ellipse 80% 60% at 60% 40%, rgba(37,99,235,.08) 0%, transparent 60%),
-                  radial-gradient(ellipse 60% 50% at 80% 80%, rgba(124,58,237,.07) 0%, transparent 60%);
+    .btn:hover { text-decoration: none; }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); color: #fff; }
+    .btn-primary:disabled { background: var(--accent); opacity: .6; cursor: default; }
+    .btn-outline {
+      background: transparent; color: var(--ink);
+      border-color: rgba(26,26,28,.28);
+    }
+    .btn-outline:hover { border-color: var(--ink); color: var(--ink); }
+    .btn-ghost-white {
+      background: transparent; color: var(--on-dark);
+      border-color: rgba(245,243,239,.4);
+    }
+    .btn-ghost-white:hover { border-color: var(--on-dark); color: var(--on-dark); }
+
+    /* ===== HERO ===== */
+    .hero { padding: 104px 0 64px; }
+    .hero-card {
+      background: var(--paper);
+      border-radius: var(--radius-card);
+      padding: 56px 48px 60px;
     }
     .hero-grid {
-      display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
-      position: relative;
+      display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, .65fr); gap: 48px; align-items: center;
     }
     .hero-badge {
-      display: inline-flex; align-items: center; gap: 8px;
-      background: var(--primary-light); color: var(--primary);
-      padding: 6px 16px; border-radius: 100px;
-      font-size: .85rem; font-weight: 600; margin-bottom: 20px;
+      display: inline-flex; align-items: center; gap: 10px;
+      color: var(--muted);
+      font-size: .9rem; font-weight: 500; margin-bottom: 20px;
       animation: fadeIn 0.6s ease;
     }
     .hero-badge .dot {
       width: 8px; height: 8px; border-radius: 50%;
-      background: var(--success); flex-shrink: 0;
+      background: var(--accent); flex-shrink: 0;
       animation: pulse-ring 2s infinite;
     }
     .hero-title {
-      margin-bottom: 24px;
+      margin-bottom: 22px;
       animation: fadeInUp 0.7s ease 0.1s both;
     }
-    .hero-title .highlight {
-      background: linear-gradient(135deg, var(--primary), var(--accent));
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
+    .hero-title .highlight { color: var(--accent); white-space: nowrap; }
     .hero-desc {
-      font-size: 1.15rem; color: var(--text-muted);
-      margin-bottom: 36px; max-width: 520px;
+      font-size: 1.1rem; color: var(--muted);
+      margin-bottom: 32px; max-width: 520px;
       animation: fadeInUp 0.7s ease 0.2s both;
     }
     .hero-actions {
-      display: flex; gap: 16px; flex-wrap: wrap;
+      display: flex; gap: 14px; flex-wrap: wrap;
       animation: fadeInUp 0.7s ease 0.3s both;
     }
-    .btn {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 14px 28px; border-radius: 10px;
-      font-size: 1rem; font-weight: 600; cursor: pointer;
-      transition: all var(--transition); text-decoration: none;
-      border: none;
-    }
-    .btn-primary {
-      background: linear-gradient(135deg, var(--primary), var(--accent));
-      background-size: 200% 200%;
-      color: #fff; box-shadow: 0 4px 15px rgba(37,99,235,.35);
-    }
-    .btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 25px rgba(37,99,235,.45);
-      text-decoration: none; color: #fff;
-      animation: gradient-shift 3s ease infinite;
-    }
-    .btn-outline {
-      background: transparent; color: var(--text);
-      border: 2px solid var(--border);
-    }
-    .btn-outline:hover {
-      border-color: var(--primary); color: var(--primary);
-      transform: translateY(-2px); text-decoration: none;
-    }
 
-    /* Chat Demo */
+    /* Демо-ролик */
     .hero-visual {
       display: flex; justify-content: center;
       animation: fadeIn 0.8s ease 0.2s both;
@@ -327,352 +358,324 @@
       justify-content: center;
       align-items: center;
     }
-    .chat-header {
-      background: linear-gradient(135deg, var(--primary), var(--accent));
-      padding: 16px 20px;
-      display: flex; align-items: center; gap: 12px; color: #fff;
-    }
-    .chat-avatar {
-      width: 42px; height: 42px; border-radius: 50%;
-      background: rgba(255,255,255,.25);
-      display: flex; align-items: center; justify-content: center;
-      font-size: 20px; flex-shrink: 0;
-    }
-    .chat-header-info { flex: 1; }
-    .chat-header-name { font-weight: 700; font-size: .95rem; }
-    .chat-header-status { font-size: .75rem; opacity: .85; }
-    .chat-messages { padding: 16px; display: flex; flex-direction: column; gap: 10px; min-height: 260px; }
-    .msg {
-      max-width: 85%; padding: 10px 14px; border-radius: 18px;
-      font-size: .88rem; line-height: 1.5;
-    }
-    .msg-user {
-      align-self: flex-end;
-      background: linear-gradient(135deg, var(--primary), var(--accent));
-      color: #fff; border-bottom-right-radius: 4px;
-    }
-    .msg-bot {
-      align-self: flex-start;
-      background: var(--bg); color: var(--text);
-      border-bottom-left-radius: 4px;
-      border: 1px solid var(--border);
-    }
-    .msg-bot .price-row {
-      display: flex; justify-content: space-between;
-      padding: 4px 0; border-bottom: 1px solid var(--border);
-      gap: 12px;
-    }
-    .msg-bot .price-row:last-child { border-bottom: none; }
-    .msg-bot .price-name { color: var(--text-muted); font-size: .82rem; }
-    .msg-bot .price-val { font-weight: 700; color: var(--primary); white-space: nowrap; }
-    .msg-time {
-      font-size: .7rem; opacity: .5; margin-top: 3px;
-      text-align: right;
-    }
-    .typing-indicator {
-      display: flex; gap: 4px; align-items: center;
-      padding: 12px 14px;
-    }
-    .typing-dot {
-      width: 8px; height: 8px; border-radius: 50%;
-      background: var(--text-light);
-      animation: typing 1.2s infinite;
-    }
-    .typing-dot:nth-child(2) { animation-delay: .2s; }
-    .typing-dot:nth-child(3) { animation-delay: .4s; }
 
     @media (max-width: 900px) {
+      .hero-card { padding: 44px 32px 48px; }
       .hero-grid { grid-template-columns: 1fr; gap: 40px; }
       .hero-visual { order: 1; }
       .chat-demo { max-width: 340px; margin: 0 auto; }
     }
     @media (max-width: 480px) {
-      .hero { padding: 100px 0 60px; }
+      .hero { padding: 84px 0 48px; }
+      .hero-card { padding: 32px 20px 44px; }
       .hero-actions { flex-direction: column; }
-      .btn { width: 100%; justify-content: center; }
+      .btn { width: 100%; }
     }
+
+    /* ===== SECTION HEADS ===== */
+    .section-label {
+      display: flex; align-items: center; gap: 9px; margin-bottom: 14px;
+      font-size: .82rem; font-weight: 500;
+      color: var(--muted); text-transform: uppercase; letter-spacing: .06em;
+    }
+    .section-label::before {
+      content: ''; width: 8px; height: 8px; border-radius: 50%;
+      background: var(--accent); flex-shrink: 0;
+    }
+    .section-title { margin-bottom: 16px; max-width: 880px; }
+    .section-desc {
+      max-width: 700px; margin: 0 0 44px;
+      font-size: 1.05rem; line-height: 1.6;
+    }
+
+    /* ===== CARDS (общий вид) ===== */
+    .step, .feature-card, .audience-card, .proof-card {
+      border-radius: var(--radius-card);
+      padding: 28px 26px 32px;
+    }
+    .feature-card, .audience-card { background: var(--paper); }
+    .step, .proof-card { background: var(--white); }
 
     /* ===== HOW IT WORKS ===== */
-    .how { background: var(--bg-white); }
-    .section-label {
-      text-align: center; margin-bottom: 12px;
-      font-size: .85rem; font-weight: 600;
-      color: var(--primary); text-transform: uppercase; letter-spacing: .08em;
-    }
-    .section-title { text-align: center; margin-bottom: 16px; }
-    .section-desc {
-      text-align: center; max-width: 580px; margin: 0 auto 56px;
-      font-size: 1.05rem;
-    }
+    .how { background: var(--paper); }
     .steps-grid {
       display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 32px; position: relative;
-    }
-    .step {
-      text-align: center; padding: 32px 24px;
-      background: var(--bg);
-      border-radius: var(--radius-lg);
-      border: 1px solid var(--border);
-      transition: transform var(--transition), box-shadow var(--transition);
-    }
-    .step:hover {
-      transform: translateY(-6px);
-      box-shadow: var(--shadow-lg);
+      gap: 20px; position: relative;
     }
     .step-num {
-      width: 48px; height: 48px; border-radius: 12px;
-      background: linear-gradient(135deg, var(--primary), var(--accent));
-      color: #fff; font-weight: 700; font-size: 1.2rem;
+      width: 44px; height: 44px; border-radius: 50%;
+      background: var(--accent);
+      color: #fff; font-weight: 600; font-size: 1.1rem;
       display: flex; align-items: center; justify-content: center;
-      margin: 0 auto 20px;
-      box-shadow: 0 4px 12px rgba(37,99,235,.3);
+      margin-bottom: 18px;
     }
-    .step-icon { font-size: 2.2rem; margin-bottom: 16px; }
-    .step h3 { margin-bottom: 10px; font-size: 1.05rem; }
-    .step p { font-size: .9rem; }
+    .step h3 { margin-bottom: 8px; }
+    .step p { font-size: .92rem; }
 
     /* ===== FEATURES ===== */
-    .features { background: linear-gradient(180deg, var(--bg) 0%, var(--bg-white) 100%); }
     .features-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 24px;
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
     }
-    .feature-card {
-      background: var(--bg-white);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 28px;
-      transition: all var(--transition);
-      position: relative; overflow: hidden;
-    }
-    .feature-card::before {
-      content: ''; position: absolute; top: 0; left: 0; right: 0;
-      height: 3px;
-      background: linear-gradient(90deg, var(--primary), var(--accent));
-      opacity: 0; transition: opacity var(--transition);
-    }
-    .feature-card:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-lg);
-      border-color: transparent;
-    }
-    .feature-card:hover::before { opacity: 1; }
-    .feature-icon {
-      width: 52px; height: 52px; border-radius: var(--radius);
-      display: flex; align-items: center; justify-content: center;
-      font-size: 1.6rem; margin-bottom: 18px;
-    }
-    .feature-icon.blue { background: var(--primary-light); }
-    .feature-icon.purple { background: var(--accent-light); }
-    .feature-icon.green { background: #DCFCE7; }
-    .feature-icon.orange { background: #FEF3C7; }
-    .feature-icon.pink { background: #FCE7F3; }
-    .feature-icon.teal { background: #CCFBF1; }
     .feature-card h3 { margin-bottom: 8px; }
     .feature-card p { font-size: .92rem; }
     .feature-badge {
-      display: inline-flex; align-items: center; gap: 5px;
-      margin-top: 12px; padding: 4px 10px; border-radius: 100px;
-      font-size: .75rem; font-weight: 600;
+      display: inline-flex; align-items: center;
+      margin-top: 14px; padding: 4px 12px; border-radius: 100px;
+      font-size: .75rem; font-weight: 500;
+      background: var(--white); border: 1px solid var(--line); color: var(--ink);
     }
-    .badge-blue { background: var(--primary-light); color: var(--primary); }
-    .badge-purple { background: var(--accent-light); color: var(--accent); }
-    .badge-green { background: #DCFCE7; color: var(--success); }
+    /* «В планах» — восьмая ячейка сетки, пунктирная рамка вместо заливки */
+    .feature-card--plans {
+      background: transparent; border: 1px dashed rgba(26,26,28,.28);
+      display: flex; flex-direction: column; align-items: flex-start; gap: 10px;
+    }
+    .feature-card .plans-title { font-size: 1rem; font-weight: 500; color: var(--ink); margin-bottom: 8px; }
+    .plan-chip {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      width: 100%; padding: 12px 0 2px;
+      border-top: 1px solid var(--line);
+      font-size: .92rem; color: var(--ink);
+    }
+    @media (max-width: 1080px) {
+      .features-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 600px) {
+      .features-grid { grid-template-columns: 1fr; }
+    }
+    .soon-badge {
+      display: inline-flex; align-items: center;
+      background: var(--accent-soft); color: var(--accent-hover);
+      padding: 3px 10px; border-radius: 100px; font-size: .75rem; font-weight: 500;
+      flex-shrink: 0;
+    }
+
+    /* ===== SOCIAL PROOF ===== */
+    .proof { background: var(--paper); }
+    .proof-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px; margin-top: 32px;
+    }
+    .proof-text { font-size: 1rem; line-height: 1.6; margin-bottom: 16px; color: var(--ink); }
+    .proof-author { font-size: .82rem; color: var(--muted); }
 
     /* ===== FOR WHOM ===== */
-    .for-whom { background: var(--bg-white); }
     .audience-grid {
       display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 28px;
+      gap: 20px;
     }
-    .audience-card {
-      border-radius: var(--radius-lg);
-      padding: 36px 28px; text-align: center;
-      transition: transform var(--transition), box-shadow var(--transition);
-      position: relative; overflow: hidden;
-    }
-    .audience-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-xl); }
-    .audience-card.card-blue {
-      background: linear-gradient(135deg, #EFF6FF, #E0EAFF);
-      border: 1px solid #BFDBFE;
-    }
-    .audience-card.card-purple {
-      background: linear-gradient(135deg, #F5F3FF, #EDE9FE);
-      border: 1px solid #DDD6FE;
-    }
-    .audience-card.card-green {
-      background: linear-gradient(135deg, #F0FDF4, #DCFCE7);
-      border: 1px solid #BBF7D0;
-    }
-    .audience-emoji { font-size: 3rem; margin-bottom: 16px; display: block; }
-    .audience-card h3 { margin-bottom: 10px; }
+    .audience-card h3 { margin-bottom: 8px; }
     .audience-card p { font-size: .92rem; }
-    .audience-perks { margin-top: 16px; list-style: none; text-align: left; }
+    .audience-perks { margin-top: 16px; list-style: none; }
     .audience-perks li {
-      padding: 5px 0; font-size: .88rem; color: var(--text-muted);
-      display: flex; align-items: center; gap: 8px;
+      padding: 5px 0; font-size: .9rem; color: var(--ink);
+      display: flex; align-items: center; gap: 10px;
     }
-    .audience-perks li::before { content: '✓'; color: var(--success); font-weight: 700; flex-shrink: 0; }
+    .audience-perks li::before { content: '✓'; color: var(--accent); font-weight: 600; flex-shrink: 0; }
 
     /* ===== STATS ===== */
-    .stats { background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%); color: #fff; padding: 60px 0; }
+    .stats { background: var(--ink); color: var(--on-dark); padding: 56px 0; }
     .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px; }
-    .stat-item { text-align: center; }
+    .stat-item { padding-left: 20px; border-left: 1px solid var(--on-dark-line); }
     .stat-num {
-      font-size: clamp(2rem, 4vw, 3rem); font-weight: 800;
+      font-size: clamp(2rem, 4vw, 3rem); font-weight: 600; letter-spacing: -1px; line-height: 1.1;
       display: block; margin-bottom: 6px;
     }
-    .stat-label { font-size: .9rem; opacity: .85; }
+    .stat-label { font-size: .9rem; color: var(--on-dark-muted); }
 
     /* ===== FAQ ===== */
-    .faq { background: var(--bg); }
-    .faq-list { max-width: 760px; margin: 0 auto; }
+    .faq { background: var(--paper); }
+    .faq-list { max-width: 880px; }
     .faq-item {
-      background: var(--bg-white); border: 1px solid var(--border);
-      border-radius: var(--radius); margin-bottom: 12px;
-      overflow: hidden; transition: box-shadow var(--transition);
+      background: var(--white);
+      border-radius: var(--radius); margin-bottom: 10px;
+      overflow: hidden;
     }
-    .faq-item.open { box-shadow: var(--shadow-md); }
     .faq-question {
       width: 100%; text-align: left; background: none; border: none;
       padding: 20px 24px; cursor: pointer;
       display: flex; align-items: center; justify-content: space-between; gap: 16px;
-      font-size: 1rem; font-weight: 600; color: var(--text);
+      font-size: 1.05rem; font-weight: 500; color: var(--ink);
       transition: color var(--transition);
     }
-    .faq-question:hover { color: var(--primary); }
+    .faq-question:hover { color: var(--accent); }
     .faq-arrow {
-      width: 24px; height: 24px; border-radius: 50%;
-      background: var(--bg); flex-shrink: 0;
-      display: flex; align-items: center; justify-content: center;
-      font-size: .8rem; transition: transform var(--transition), background var(--transition);
+      flex-shrink: 0;
+      font-size: 1.5rem; line-height: 1; font-weight: 400; color: var(--accent);
+      transition: transform var(--transition);
     }
-    .faq-item.open .faq-arrow { transform: rotate(180deg); background: var(--primary-light); }
+    .faq-item.open .faq-arrow { transform: rotate(45deg); }
     .faq-answer {
       max-height: 0; overflow: hidden;
-      transition: max-height 0.4s ease, padding 0.4s ease;
+      transition: max-height 0.4s ease;
     }
-    .faq-item.open .faq-answer { max-height: 200px; }
-    .faq-answer-inner { padding: 0 24px 20px; color: var(--text-muted); line-height: 1.7; }
+    .faq-item.open .faq-answer { max-height: 480px; }
+    .faq-answer-inner { padding: 0 24px 22px; color: var(--muted); line-height: 1.65; max-width: 760px; }
 
     /* ===== CTA BANNER ===== */
     .cta-banner {
-      background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
-      padding: 80px 0; text-align: center; color: #fff;
-      position: relative; overflow: hidden;
+      background: var(--ink);
+      padding: 88px 0; color: var(--on-dark);
     }
-    .cta-banner::before {
-      content: ''; position: absolute; inset: 0;
-      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    .cta-banner h2 { color: var(--on-dark); margin-bottom: 16px; }
+    .cta-banner p { font-size: 1.1rem; margin-bottom: 32px; color: rgba(245,243,239,.78); }
+    .cta-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+
+    /* ===== ФОРМА ЗАЯВКИ ===== */
+    .contact-grid {
+      display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 520px);
+      gap: 64px; align-items: start;
     }
-    .cta-banner h2 { color: #fff; margin-bottom: 16px; position: relative; }
-    .cta-banner p { font-size: 1.1rem; opacity: .9; margin-bottom: 36px; position: relative; color: rgba(255,255,255,.9); }
-    .btn-white {
-      background: #fff; color: var(--primary);
-      box-shadow: 0 4px 15px rgba(0,0,0,.15);
-      position: relative;
+    .contact-text h2 { margin-bottom: 16px; }
+    .contact-lead { font-size: 1.05rem; max-width: 460px; margin-bottom: 32px; }
+    .contact-links { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+    .contact-links a {
+      display: inline-flex; align-items: center; gap: 12px;
+      font-size: 1.1rem; font-weight: 500; color: var(--ink);
+      transition: color var(--transition);
     }
-    .btn-white:hover {
-      transform: translateY(-2px); box-shadow: 0 8px 25px rgba(0,0,0,.2);
-      text-decoration: none; color: var(--primary);
+    .contact-links a:hover { color: var(--accent); text-decoration: none; }
+    .contact-links .ico { color: var(--accent); }
+    .lead {
+      background: var(--paper);
+      border-radius: var(--radius-card);
+      padding: 32px 32px 40px;
     }
-    .btn-ghost-white {
-      background: transparent; color: #fff;
-      border: 2px solid rgba(255,255,255,.5);
-      position: relative;
+    .lead__fields { border: 0; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+    .field { display: flex; flex-direction: column; gap: 6px; }
+    .field label { font-size: .875rem; font-weight: 500; }
+    .field .req { color: var(--accent); }
+    .field .opt { font-weight: 400; color: var(--muted); }
+    .field input,
+    .field textarea {
+      width: 100%;
+      min-height: 50px;
+      padding: 12px 16px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-btn);
+      background: var(--white);
+      color: var(--ink);
+      font-size: 1rem;
+      line-height: 1.4;
+      outline: none;
+      transition: border-color var(--transition);
     }
-    .btn-ghost-white:hover {
-      border-color: #fff; background: rgba(255,255,255,.1);
-      text-decoration: none; color: #fff; transform: translateY(-2px);
+    .field input::placeholder,
+    .field textarea::placeholder { color: rgba(26,26,28,.4); }
+    .field input:focus,
+    .field textarea:focus { border-color: var(--ink); }
+    .field input[aria-invalid="true"],
+    .field textarea[aria-invalid="true"] { border-color: var(--accent); }
+    .field textarea { min-height: 96px; resize: vertical; }
+    .field__hint { font-size: .8rem; line-height: 1.4; color: var(--muted); }
+    .field__error { font-size: .8rem; line-height: 1.4; color: var(--accent-hover); }
+    /* поле-ловушка для ботов: человек его не видит и не попадает в него с клавиатуры */
+    .lead__trap { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+    .lead__submit { width: 100%; margin-top: 4px; }
+    .lead__note { font-size: .8rem; line-height: 1.45; color: var(--muted); }
+    .lead__note a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+    .lead__note a:hover { color: var(--accent); }
+    .lead__msg { font-size: .95rem; line-height: 1.5; color: var(--accent-hover); }
+    .lead__msg a { color: inherit; font-weight: 500; white-space: nowrap; }
+    .lead__done {
+      display: flex; align-items: flex-start; gap: 12px;
+      font-size: 1.2rem; font-weight: 500; line-height: 1.35; color: var(--ink);
+      outline: none;
     }
-    .cta-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .lead__done::before {
+      content: ''; width: 10px; height: 10px; margin-top: 8px;
+      border-radius: 50%; background: var(--accent); flex-shrink: 0;
+    }
+    @media (max-width: 900px) {
+      .contact-grid { grid-template-columns: 1fr; gap: 36px; }
+    }
+    @media (max-width: 480px) {
+      .lead { padding: 24px 20px 36px; }
+    }
 
     /* ===== FOOTER ===== */
+    /* снизу запас под плавающие кнопки «Попробовать» и «Наверх», чтобы они не закрывали строку с копирайтом */
     footer {
-      background: var(--text); color: rgba(255,255,255,.7);
-      padding: 48px 0 24px;
+      background: var(--ink); color: var(--on-dark-muted);
+      padding: 56px 0 92px;
     }
     .footer-grid {
-      display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
-      gap: 48px; margin-bottom: 40px;
+      display: grid; grid-template-columns: 1.7fr .9fr 1.3fr 1.1fr;
+      gap: 40px; margin-bottom: 40px;
     }
-    .footer-brand { }
     .footer-logo {
-      display: flex; align-items: center; gap: 10px;
-      font-weight: 700; font-size: 1.1rem; color: #fff;
-      margin-bottom: 14px;
+      display: inline-flex; align-items: center; gap: 14px;
+      margin-bottom: 16px;
     }
-    .footer-logo .logo-icon {
-      width: 36px; height: 36px; border-radius: 8px;
-      background: linear-gradient(135deg, var(--primary), var(--accent));
-      display: flex; align-items: center; justify-content: center;
-      font-size: 18px;
+    .footer-logo:hover { text-decoration: none; }
+    .footer-logo img { display: block; height: 48px; width: auto; }
+    .footer-logo span {
+      padding-left: 14px; border-left: 1px solid var(--on-dark-line);
+      font-size: .9rem; font-weight: 500; line-height: 1.25; color: var(--on-dark-muted);
     }
-    .footer-desc { font-size: .9rem; line-height: 1.7; max-width: 300px; }
-    .footer-col h4 { color: #fff; font-size: .9rem; margin-bottom: 16px; }
+    .footer-desc { font-size: .9rem; line-height: 1.6; max-width: 340px; color: var(--on-dark-muted); }
+    .footer-address { margin-top: 14px; }
+    footer h4 { color: var(--on-dark); font-size: .9rem; font-weight: 500; margin-bottom: 16px; }
     .footer-links { list-style: none; }
     .footer-links li { margin-bottom: 10px; }
-    .footer-links a { color: rgba(255,255,255,.6); font-size: .88rem; transition: color var(--transition); }
-    .footer-links a:hover { color: #fff; text-decoration: none; }
+    .footer-links a { color: var(--on-dark-muted); font-size: .88rem; transition: color var(--transition); }
+    .footer-links a:hover { color: var(--on-dark); text-decoration: none; }
     .footer-bottom {
-      border-top: 1px solid rgba(255,255,255,.1);
+      border-top: 1px solid var(--on-dark-line);
       padding-top: 24px;
       display: flex; justify-content: space-between; align-items: center;
       flex-wrap: wrap; gap: 12px;
       font-size: .82rem;
     }
-    @media (max-width: 768px) {
+    @media (max-width: 900px) {
       .footer-grid { grid-template-columns: 1fr 1fr; }
       .footer-brand { grid-column: 1 / -1; }
     }
     @media (max-width: 480px) {
-      .footer-grid { grid-template-columns: 1fr; }
-      .footer-bottom { flex-direction: column; text-align: center; }
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; }
     }
 
     /* ===== SCROLL TOP ===== */
     .scroll-top {
       position: fixed; bottom: 28px; right: 28px; z-index: 99;
       width: 44px; height: 44px; border-radius: 50%;
-      background: var(--primary); color: #fff; border: none; cursor: pointer;
-      box-shadow: var(--shadow-lg);
+      background: var(--ink); color: var(--on-dark);
+      border: 1px solid var(--on-dark-line); cursor: pointer;
       display: flex; align-items: center; justify-content: center;
       font-size: 1.1rem;
-      opacity: 0; transform: translateY(10px);
-      transition: all var(--transition);
+      opacity: 0; transform: translateY(10px); pointer-events: none;
+      transition: opacity var(--transition), transform var(--transition), background var(--transition);
     }
-    .scroll-top.visible { opacity: 1; transform: translateY(0); }
-    .scroll-top:hover { background: var(--primary-dark); transform: translateY(-2px); }
+    .scroll-top.visible { opacity: 1; transform: translateY(0); pointer-events: auto; }
+    .scroll-top:hover { background: var(--accent); }
 
     /* ===== TELEGRAM FLOAT ===== */
     .tg-float {
       position: fixed; bottom: 28px; left: 28px; z-index: 99;
-      background: #2AABEE; color: #fff;
-      border-radius: 100px; border: none; cursor: pointer;
+      background: var(--ink); color: var(--on-dark);
+      border-radius: 100px; border: 1px solid var(--on-dark-line); cursor: pointer;
       padding: 12px 20px;
       display: flex; align-items: center; gap: 8px;
-      font-size: .9rem; font-weight: 600;
-      box-shadow: 0 4px 20px rgba(42,171,238,.4);
-      transition: all var(--transition); text-decoration: none;
+      font-size: .9rem; font-weight: 500;
+      transition: background var(--transition); text-decoration: none;
     }
-    .tg-float:hover { transform: translateY(-3px); box-shadow: 0 8px 30px rgba(42,171,238,.5); color: #fff; text-decoration: none; }
+    .tg-float:hover { background: var(--accent); color: #fff; text-decoration: none; }
     .tg-float svg { width: 20px; height: 20px; flex-shrink: 0; }
+    /* на средних экранах подпись наезжала бы на левый край текста — остаётся круглая кнопка со значком */
+    @media (min-width: 769px) and (max-width: 1560px) {
+      .tg-float { width: 48px; height: 48px; padding: 0; justify-content: center; }
+      .tg-float svg { width: 22px; height: 22px; }
+      .tg-float-text { display: none; }
+    }
 
     /* ===== MISC ===== */
-    .tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+    .tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 28px; }
     .tag {
-      padding: 4px 12px; border-radius: 100px;
-      font-size: .78rem; font-weight: 600;
-      background: var(--bg); border: 1px solid var(--border);
-      color: var(--text-muted);
-    }
-    .divider { border: none; border-top: 1px solid var(--border); margin: 0; }
-
-    .soon-badge {
-      display: inline-flex; align-items: center; gap: 4px;
-      background: #FEF3C7; color: #92400E;
-      padding: 3px 10px; border-radius: 100px; font-size: .75rem; font-weight: 600;
-      margin-left: 8px;
+      padding: 6px 14px; border-radius: 100px;
+      font-size: .82rem; font-weight: 500;
+      background: var(--white); border: 1px solid var(--line);
+      color: var(--muted);
     }
   </style>
   <!-- Yandex.Metrika counter -->
@@ -690,11 +693,26 @@
 </head>
 <body>
 
+<!-- Значки: простые линейные, рисуются цветом акцента -->
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+  <symbol id="i-umbrella" viewBox="0 0 24 24"><path d="M23 12a11.05 11.05 0 0 0-22 0zM18 19a3 3 0 0 1-6 0v-7"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+</svg>
+
 <!-- ===== NAVBAR ===== -->
 <nav class="navbar" id="navbar" aria-label="Основная навигация">
   <div class="nav-inner">
     <a href="#" class="nav-logo" aria-label="Hotel Pricing Bot — на главную">
-      <div class="logo-icon" aria-hidden="true">🏨</div>
+      <img src="brand/sign-light.svg" alt="" width="44" height="44" aria-hidden="true">
       <span>Hotel Pricing Bot</span>
     </a>
     <ul class="nav-links" id="nav-links" role="list">
@@ -715,6 +733,7 @@
 <!-- ===== HERO ===== -->
 <section class="hero" id="home" aria-label="Главный экран">
   <div class="container">
+    <div class="hero-card">
     <div class="hero-grid">
       <div class="hero-content">
         <div class="hero-badge">
@@ -722,7 +741,7 @@
           Бот работает прямо сейчас
         </div>
         <h1 class="hero-title">
-          Цену на номер — <span class="highlight">за секунду</span>, в Telegram
+          Цену на номер&nbsp;— <span class="highlight">за секунду</span>, в Telegram<span class="h-dot" aria-hidden="true">.</span>
         </h1>
         <p class="hero-desc">
           Гость пишет свободным текстом: «Хочу на выходные, двое взрослых и ребёнок». Бот моментально рассчитывает стоимость по всем категориям номеров с учётом сезонности.
@@ -738,10 +757,10 @@
           </a>
         </div>
         <div class="tags" aria-label="Ключевые характеристики">
-          <span class="tag">🆓 Бесплатный тест</span>
-          <span class="tag">🤖 AI-понимание текста</span>
-          <span class="tag">📅 Сезонные тарифы</span>
-          <span class="tag">🔒 152-ФЗ</span>
+          <span class="tag">Бесплатный тест</span>
+          <span class="tag">AI-понимание текста</span>
+          <span class="tag">Сезонные тарифы</span>
+          <span class="tag">152-ФЗ</span>
         </div>
       </div>
 
@@ -755,6 +774,7 @@
           </video>
         </div>
       </div>
+    </div>
     </div>
   </div>
 </section>
@@ -787,29 +807,25 @@
 <section class="how" id="how" aria-labelledby="how-title">
   <div class="container">
     <p class="section-label reveal">Принцип работы</p>
-    <h2 class="section-title reveal" id="how-title">Четыре шага от вопроса до цены</h2>
+    <h2 class="section-title reveal" id="how-title">Четыре шага от вопроса до цены<span class="h-dot" aria-hidden="true">.</span></h2>
     <p class="section-desc reveal">Никаких форм, никаких звонков. Гость получает расчёт прямо в Telegram за несколько секунд.</p>
     <div class="steps-grid">
       <div class="step reveal reveal-delay-1">
-        <div class="step-icon">✍️</div>
         <div class="step-num">1</div>
         <h3>Гость пишет свободным текстом</h3>
         <p>«Хочу номер с 15 по 20 июля для 2 взрослых и ребёнка» — бот понимает любую формулировку на русском.</p>
       </div>
       <div class="step reveal reveal-delay-2">
-        <div class="step-icon">🧠</div>
         <div class="step-num">2</div>
         <h3>AI извлекает параметры</h3>
         <p>LLM автоматически определяет даты, количество гостей и другие детали из сообщения.</p>
       </div>
       <div class="step reveal reveal-delay-3">
-        <div class="step-icon">🧮</div>
         <div class="step-num">3</div>
         <h3>Посуточный расчёт</h3>
         <p>Стоимость считается по каждым суткам: учитываются смены сезонов, повышенные цены на пятницу и субботу.</p>
       </div>
       <div class="step reveal reveal-delay-4">
-        <div class="step-icon">📋</div>
         <div class="step-num">4</div>
         <h3>Результат</h3>
         <p>Гость получает цены по всем категориям. Если нужно несколько номеров — собирает набор в корзину и получает итоговый расчёт.</p>
@@ -822,56 +838,54 @@
 <section class="features" id="features" aria-labelledby="features-title">
   <div class="container">
     <p class="section-label reveal">Возможности</p>
-    <h2 class="section-title reveal" id="features-title">Всё что нужно для продаж через Telegram</h2>
+    <h2 class="section-title reveal" id="features-title">Всё что нужно для продаж через Telegram<span class="h-dot" aria-hidden="true">.</span></h2>
     <p class="section-desc reveal">Продуманные функции для отеля любого масштаба</p>
     <div class="features-grid">
       <article class="feature-card reveal reveal-delay-1">
-        <div class="feature-icon blue" aria-hidden="true">💬</div>
+        <div class="feature-icon icon-chip" aria-hidden="true"><svg class="ico"><use href="#i-message"/></svg></div>
         <h3>Понимание свободного текста</h3>
         <p>LLM распознаёт запрос в любой формулировке. Гостю не нужно следовать строгому шаблону — пишет как привык.</p>
-        <span class="feature-badge badge-blue">AI-powered</span>
+        <span class="feature-badge">AI-powered</span>
       </article>
       <article class="feature-card reveal reveal-delay-2">
-        <div class="feature-icon purple" aria-hidden="true">📅</div>
+        <div class="feature-icon icon-chip" aria-hidden="true"><svg class="ico"><use href="#i-calendar"/></svg></div>
         <h3>Посуточный расчёт с сезонностью</h3>
         <p>Каждые сутки считаются по актуальному тарифу. Если период захватывает несколько сезонов — цена корректируется автоматически.</p>
-        <span class="feature-badge badge-purple">Точность 100%</span>
+        <span class="feature-badge">Точность 100%</span>
       </article>
       <article class="feature-card reveal reveal-delay-3">
-        <div class="feature-icon green" aria-hidden="true">🏨</div>
+        <div class="feature-icon icon-chip" aria-hidden="true"><svg class="ico"><use href="#i-building"/></svg></div>
         <h3>Все категории номеров</h3>
         <p>Студия, Семейный, Стандарт, Стандарт+ — гость получает цены по всем вариантам в одном ответе.</p>
-        <span class="feature-badge badge-green">4 категории</span>
+        <span class="feature-badge">4 категории</span>
       </article>
       <article class="feature-card reveal reveal-delay-1">
-        <div class="feature-icon orange" aria-hidden="true">📆</div>
+        <div class="feature-icon icon-chip" aria-hidden="true"><svg class="ico"><use href="#i-sun"/></svg></div>
         <h3>Выходные = пятница + суббота</h3>
         <p>Weekend-тариф автоматически применяется к пятнице и субботе. Повышенные цены на выходные учитываются без ручных настроек.</p>
       </article>
       <article class="feature-card reveal reveal-delay-2">
-        <div class="feature-icon pink" aria-hidden="true">🔒</div>
+        <div class="feature-icon icon-chip" aria-hidden="true"><svg class="ico"><use href="#i-lock"/></svg></div>
         <h3>Соответствие 152-ФЗ</h3>
         <p>Встроенный consent flow: гость даёт явное согласие на обработку персональных данных перед расчётом. Всё задокументировано.</p>
       </article>
       <article class="feature-card reveal reveal-delay-3">
-        <div class="feature-icon teal" aria-hidden="true">🛡️</div>
+        <div class="feature-icon icon-chip" aria-hidden="true"><svg class="ico"><use href="#i-shield"/></svg></div>
         <h3>Guard service</h3>
         <p>Фильтр нецелевых запросов. Бот занимается только расчётом стоимости — никаких разговоров о погоде или рецептах.</p>
       </article>
       <article class="feature-card reveal reveal-delay-1">
-        <div class="feature-icon blue" aria-hidden="true">🏘️</div>
+        <div class="feature-icon icon-chip" aria-hidden="true"><svg class="ico"><use href="#i-grid"/></svg></div>
         <h3>Несколько номеров</h3>
         <p>Если гостей больше, чем вмещает один номер — бот автоматически предложит мульти-номерной расчёт. Гость собирает набор номеров в корзину и получает итоговую стоимость.</p>
-        <span class="feature-badge badge-blue">Новое</span>
+        <span class="feature-badge">Новое</span>
       </article>
-    </div>
-    <div style="text-align:center; margin-top: 40px;" class="reveal">
-      <p style="font-size:.95rem; color: var(--text-muted); margin-bottom: 12px;">В планах:</p>
-      <div style="display: inline-flex; gap: 12px; flex-wrap: wrap; justify-content: center;">
-        <span style="padding: 8px 18px; border-radius: 100px; background: var(--bg-white); border: 1px solid var(--border); font-size: .88rem; color: var(--text-muted);">
-          MAX мессенджер <span class="soon-badge">Скоро</span>
+      <div class="feature-card feature-card--plans reveal reveal-delay-2">
+        <p class="plans-title">В планах:</p>
+        <span class="plan-chip">
+          Другие мессенджеры <span class="soon-badge">Скоро</span>
         </span>
-        <span style="padding: 8px 18px; border-radius: 100px; background: var(--bg-white); border: 1px solid var(--border); font-size: .88rem; color: var(--text-muted);">
+        <span class="plan-chip">
           Интеграция с PMS <span class="soon-badge">Скоро</span>
         </span>
       </div>
@@ -880,21 +894,21 @@
 </section>
 
 <!-- ===== SOCIAL PROOF ===== -->
-<section id="social-proof" style="padding: 60px 0; background: var(--bg);">
+<section class="proof" id="social-proof">
   <div class="container">
-    <h2 style="text-align:center; margin-bottom: 40px;">Уже используют отели</h2>
-    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
-      <div style="background: var(--bg-white); border-radius:12px; padding:28px; border:1px solid var(--border);">
-        <p style="font-size:15px; line-height:1.6; margin-bottom:16px; color: var(--text);">
+    <h2 class="section-title">Уже используют отели<span class="h-dot" aria-hidden="true">.</span></h2>
+    <div class="proof-grid">
+      <div class="proof-card">
+        <p class="proof-text">
           «Администраторы перестали тратить время на однотипные вопросы о ценах. Гости получают расчёт мгновенно, даже ночью.»
         </p>
-        <div style="font-size:13px; color: var(--text-muted);">— Управляющий, отель 3*, Краснодарский край</div>
+        <div class="proof-author">— Управляющий, отель 3*, Краснодарский край</div>
       </div>
-      <div style="background: var(--bg-white); border-radius:12px; padding:28px; border:1px solid var(--border);">
-        <p style="font-size:15px; line-height:1.6; margin-bottom:16px; color: var(--text);">
+      <div class="proof-card">
+        <p class="proof-text">
           «Внедрили за 3 дня. Бот корректно обрабатывает сложные запросы — несколько номеров, дети разного возраста, разные сезоны.»
         </p>
-        <div style="font-size:13px; color: var(--text-muted);">— Владелец апарт-отеля, Анапа</div>
+        <div class="proof-author">— Владелец апарт-отеля, Анапа</div>
       </div>
     </div>
   </div>
@@ -904,11 +918,11 @@
 <section class="for-whom" id="for-whom" aria-labelledby="forwhom-title">
   <div class="container">
     <p class="section-label reveal">Для кого</p>
-    <h2 class="section-title reveal" id="forwhom-title">Подходит для любого объекта размещения</h2>
+    <h2 class="section-title reveal" id="forwhom-title">Подходит для любого объекта размещения<span class="h-dot" aria-hidden="true">.</span></h2>
     <p class="section-desc reveal">От небольших гостиниц до апарт-отелей — бот адаптируется под ваши категории и тарифы.</p>
     <div class="audience-grid">
-      <article class="audience-card card-blue reveal reveal-delay-1">
-        <span class="audience-emoji" aria-hidden="true">🏨</span>
+      <article class="audience-card reveal reveal-delay-1">
+        <div class="audience-icon icon-chip" aria-hidden="true"><svg class="ico"><use href="#i-building"/></svg></div>
         <h3>Отели и гостиницы</h3>
         <p>Разгрузите администраторов от рутинных расчётов. Гости получают ответ мгновенно — в любое время суток.</p>
         <ul class="audience-perks">
@@ -917,8 +931,8 @@
           <li>Без пропущенных звонков</li>
         </ul>
       </article>
-      <article class="audience-card card-purple reveal reveal-delay-2">
-        <span class="audience-emoji" aria-hidden="true">🏠</span>
+      <article class="audience-card reveal reveal-delay-2">
+        <div class="audience-icon icon-chip" aria-hidden="true"><svg class="ico"><use href="#i-home"/></svg></div>
         <h3>Апартаменты и апарт-отели</h3>
         <p>Гибкое ценообразование по сезонам и типам апартаментов — бот покажет все варианты в одном сообщении.</p>
         <ul class="audience-perks">
@@ -927,8 +941,8 @@
           <li>Понимание деталей запроса</li>
         </ul>
       </article>
-      <article class="audience-card card-green reveal reveal-delay-3">
-        <span class="audience-emoji" aria-hidden="true">🌴</span>
+      <article class="audience-card reveal reveal-delay-3">
+        <div class="audience-icon icon-chip" aria-hidden="true"><svg class="ico"><use href="#i-umbrella"/></svg></div>
         <h3>Санатории и базы отдыха</h3>
         <p>Учёт детей, взрослых и специальных категорий гостей. Сложные тарифные сетки — без путаницы.</p>
         <ul class="audience-perks">
@@ -945,14 +959,14 @@
 <section class="faq" id="faq" aria-labelledby="faq-title">
   <div class="container">
     <p class="section-label reveal">FAQ</p>
-    <h2 class="section-title reveal" id="faq-title">Частые вопросы</h2>
+    <h2 class="section-title reveal" id="faq-title">Частые вопросы<span class="h-dot" aria-hidden="true">.</span></h2>
     <p class="section-desc reveal">Если не нашли ответа — напишите нам</p>
 
     <div class="faq-list" role="list">
       <div class="faq-item reveal" role="listitem">
         <button class="faq-question" aria-expanded="false">
           Как работает бот?
-          <span class="faq-arrow" aria-hidden="true">▼</span>
+          <span class="faq-arrow" aria-hidden="true">+</span>
         </button>
         <div class="faq-answer" role="region">
           <div class="faq-answer-inner">
@@ -964,11 +978,11 @@
       <div class="faq-item reveal reveal-delay-1" role="listitem">
         <button class="faq-question" aria-expanded="false">
           Какие мессенджеры поддерживаются?
-          <span class="faq-arrow" aria-hidden="true">▼</span>
+          <span class="faq-arrow" aria-hidden="true">+</span>
         </button>
         <div class="faq-answer" role="region">
           <div class="faq-answer-inner">
-            Сейчас бот работает в Telegram. В ближайших планах — подключение MAX мессенджера (бывший Mail.ru) и интеграция с PMS-системами для автоматической синхронизации тарифов.
+            Сейчас бот работает в Telegram. В ближайших планах — подключение других мессенджеров и интеграция с PMS-системами для автоматической синхронизации тарифов.
           </div>
         </div>
       </div>
@@ -976,7 +990,7 @@
       <div class="faq-item reveal reveal-delay-2" role="listitem">
         <button class="faq-question" aria-expanded="false">
           Соответствует ли бот требованиям 152-ФЗ?
-          <span class="faq-arrow" aria-hidden="true">▼</span>
+          <span class="faq-arrow" aria-hidden="true">+</span>
         </button>
         <div class="faq-answer" role="region">
           <div class="faq-answer-inner">
@@ -988,7 +1002,7 @@
       <div class="faq-item reveal reveal-delay-3" role="listitem">
         <button class="faq-question" aria-expanded="false">
           Как учитывается сезонность?
-          <span class="faq-arrow" aria-hidden="true">▼</span>
+          <span class="faq-arrow" aria-hidden="true">+</span>
         </button>
         <div class="faq-answer" role="region">
           <div class="faq-answer-inner">
@@ -1000,7 +1014,7 @@
       <div class="faq-item reveal" role="listitem">
         <button class="faq-question" aria-expanded="false">
           Что такое guard service?
-          <span class="faq-arrow" aria-hidden="true">▼</span>
+          <span class="faq-arrow" aria-hidden="true">+</span>
         </button>
         <div class="faq-answer" role="region">
           <div class="faq-answer-inner">
@@ -1012,11 +1026,11 @@
       <div class="faq-item reveal reveal-delay-1" role="listitem">
         <button class="faq-question" aria-expanded="false">
           Как подключить бот к своему отелю?
-          <span class="faq-arrow" aria-hidden="true">▼</span>
+          <span class="faq-arrow" aria-hidden="true">+</span>
         </button>
         <div class="faq-answer" role="region">
           <div class="faq-answer-inner">
-            Свяжитесь с нами через сайт tasolution.ru. Мы настраиваем бот под ваши категории номеров, тарифную сетку и сезонность. Среднее время внедрения — от нескольких дней.
+            Свяжитесь с нами через сайт point-a.ru. Мы настраиваем бот под ваши категории номеров, тарифную сетку и сезонность. Среднее время внедрения — от нескольких дней.
           </div>
         </div>
       </div>
@@ -1024,7 +1038,7 @@
       <div class="faq-item reveal reveal-delay-2" role="listitem">
         <button class="faq-question" aria-expanded="false">
           Что если гостей больше, чем вмещает один номер?
-          <span class="faq-arrow" aria-hidden="true">▼</span>
+          <span class="faq-arrow" aria-hidden="true">+</span>
         </button>
         <div class="faq-answer" role="region">
           <div class="faq-answer-inner">
@@ -1042,11 +1056,11 @@
     <h2 id="cta-title">Готовы автоматизировать расчёт стоимости?</h2>
     <p>Попробуйте тестового бота прямо сейчас — без регистрации и без обязательств</p>
     <div class="cta-actions">
-      <a href="https://t.me/tarate_bot" class="btn btn-white" target="_blank" rel="noopener">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="#2563EB" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+      <a href="https://t.me/tarate_bot" class="btn btn-primary" target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
         Открыть @tarate_bot
       </a>
-      <a href="https://tasolution.ru" class="btn btn-ghost-white" target="_blank" rel="noopener">
+      <a href="https://point-a.ru" class="btn btn-ghost-white" target="_blank" rel="noopener">
         Связаться с нами
       </a>
     </div>
@@ -1054,39 +1068,53 @@
 </section>
 
 <!-- ===== CONTACT FORM ===== -->
-<section id="contact" aria-label="Оставить заявку" style="padding:80px 0;background:var(--bg-white);">
-  <div class="container" style="max-width:560px;">
-    <div style="text-align:center;margin-bottom:40px;">
-      <h2 style="font-size:2rem;margin-bottom:12px;">Оставить заявку</h2>
-      <p style="color:var(--text-muted);font-size:1.05rem;">Расскажите о вашем отеле — мы свяжемся и поможем настроить бота</p>
+<!-- Заявка уходит на приёмник основного сайта point-a.ru (см. скрипт внизу страницы) -->
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="container contact-grid">
+    <div class="contact-text">
+      <h2 id="contact-title">Оставить заявку<span class="h-dot" aria-hidden="true">.</span></h2>
+      <p class="contact-lead">Расскажите о вашем отеле — мы свяжемся и поможем настроить бота</p>
+      <div class="contact-links">
+        <a href="tel:+78612132513"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>+7 (861) 213-25-13</a>
+        <a href="mailto:info@point-a.ru"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg>info@point-a.ru</a>
+      </div>
     </div>
-    <form id="contact-form" onsubmit="handleContactForm(event)" novalidate style="display:flex;flex-direction:column;gap:16px;">
-      <div>
-        <label for="c-name" style="display:block;font-size:.85rem;font-weight:600;margin-bottom:6px;">Ваше имя</label>
-        <input type="text" id="c-name" name="name" placeholder="Иван Петров" required autocomplete="name"
-          style="width:100%;padding:12px 14px;border:1px solid var(--border);border-radius:10px;font-size:.95rem;font-family:inherit;outline:none;transition:.2s;"
-          onfocus="this.style.borderColor='var(--primary)';this.style.boxShadow='0 0 0 3px rgba(37,99,235,.1)'"
-          onblur="this.style.borderColor='var(--border)';this.style.boxShadow='none'">
-      </div>
-      <div>
-        <label for="c-contact" style="display:block;font-size:.85rem;font-weight:600;margin-bottom:6px;">Телефон или Telegram</label>
-        <input type="text" id="c-contact" name="contact" placeholder="+7 (___) ___-__-__ или @username" required autocomplete="tel"
-          style="width:100%;padding:12px 14px;border:1px solid var(--border);border-radius:10px;font-size:.95rem;font-family:inherit;outline:none;transition:.2s;"
-          onfocus="this.style.borderColor='var(--primary)';this.style.boxShadow='0 0 0 3px rgba(37,99,235,.1)'"
-          onblur="this.style.borderColor='var(--border)';this.style.boxShadow='none'">
-      </div>
-      <div>
-        <label for="c-message" style="display:block;font-size:.85rem;font-weight:600;margin-bottom:6px;">Комментарий <span style="font-weight:400;color:var(--text-light);">(необязательно)</span></label>
-        <textarea id="c-message" name="message" placeholder="Расскажите о вашем объекте или задайте вопрос" rows="3"
-          style="width:100%;padding:12px 14px;border:1px solid var(--border);border-radius:10px;font-size:.95rem;font-family:inherit;outline:none;resize:vertical;transition:.2s;"
-          onfocus="this.style.borderColor='var(--primary)';this.style.boxShadow='0 0 0 3px rgba(37,99,235,.1)'"
-          onblur="this.style.borderColor='var(--border)';this.style.boxShadow='none'"></textarea>
-      </div>
-      <div class="h-captcha" data-captcha="true" style="margin-bottom:4px;"></div>
-      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:14px;font-size:1rem;">
-        Отправить заявку →
-      </button>
-    </form>
+    <div class="lead">
+      <form id="lead-form" novalidate>
+        <fieldset class="lead__fields" disabled>
+          <div class="field">
+            <label for="lead-name">Имя <span class="req" aria-hidden="true">*</span></label>
+            <input type="text" id="lead-name" name="name" autocomplete="name" maxlength="120" placeholder="Иван Петров" required aria-describedby="lead-name-error">
+            <p class="field__error" id="lead-name-error" hidden></p>
+          </div>
+          <div class="field">
+            <label for="lead-phone">Телефон <span class="req" aria-hidden="true">*</span></label>
+            <input type="tel" id="lead-phone" name="phone" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="+7 900 000-00-00" required aria-describedby="lead-phone-error">
+            <p class="field__error" id="lead-phone-error" hidden></p>
+          </div>
+          <div class="field">
+            <label for="lead-email">Электронная почта <span class="req" aria-hidden="true">*</span></label>
+            <input type="email" id="lead-email" name="email" autocomplete="email" inputmode="email" maxlength="120" placeholder="name@example.ru" required aria-describedby="lead-email-error">
+            <p class="field__error" id="lead-email-error" hidden></p>
+          </div>
+          <div class="field">
+            <label for="lead-comment">Комментарий <span class="opt">(необязательно)</span></label>
+            <textarea id="lead-comment" name="comment" rows="3" maxlength="2000" placeholder="Расскажите о вашем объекте или задайте вопрос" aria-describedby="lead-comment-hint lead-comment-error"></textarea>
+            <p class="field__hint" id="lead-comment-hint">Если удобнее общаться в Telegram, укажите здесь свой @username.</p>
+            <p class="field__error" id="lead-comment-error" hidden></p>
+          </div>
+          <div class="lead__trap" aria-hidden="true">
+            <label for="lead-website">Сайт</label>
+            <input type="text" id="lead-website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+          <button type="submit" class="btn btn-primary lead__submit">Отправить заявку</button>
+          <p class="lead__note">Нажимая кнопку, вы соглашаетесь с <a href="https://point-a.ru/politics-confendiality" target="_blank" rel="noopener">политикой обработки персональных данных</a></p>
+          <p class="lead__msg" id="lead-error" role="alert" hidden></p>
+          <noscript><p class="lead__msg">Форма работает только с включённым JavaScript. Позвоните нам: <a href="tel:+78612132513">+7 (861) 213-25-13</a> или напишите на <a href="mailto:info@point-a.ru">info@point-a.ru</a></p></noscript>
+        </fieldset>
+      </form>
+      <p class="lead__done" id="lead-done" role="status" tabindex="-1" hidden>Заявка отправлена. Мы свяжемся с вами в рабочее время.</p>
+    </div>
   </div>
 </section>
 
@@ -1095,12 +1123,15 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <div class="footer-logo">
-          <div class="logo-icon" aria-hidden="true">🏨</div>
+        <a href="https://point-a.ru/" class="footer-logo" target="_blank" rel="noopener" aria-label="Точка Автоматизации — сайт компании">
+          <img src="brand/logo-white.svg" alt="Точка Автоматизации" width="151" height="48">
           <span>Hotel Pricing Bot</span>
-        </div>
+        </a>
         <p class="footer-desc">
-          Telegram-бот для мгновенного расчёта стоимости проживания. Разработан командой TASolution для автоматизации отелей.
+          Telegram-бот для мгновенного расчёта стоимости проживания. Разработан командой «Точка Автоматизации» для автоматизации отелей.
+        </p>
+        <p class="footer-desc footer-address">
+          353440, Краснодарский край, г. Анапа, ул. Кирова, д. 1, к. 2, помещение 105/1
         </p>
       </div>
       <nav aria-label="Разделы сайта">
@@ -1115,7 +1146,7 @@
       <div>
         <h4>Наши проекты</h4>
         <ul class="footer-links">
-          <li><a href="https://tasolution.ru/" target="_blank" rel="noopener">TASolution — автоматизация отелей</a></li>
+          <li><a href="https://point-a.ru/" target="_blank" rel="noopener">Точка Автоматизации — автоматизация отелей</a></li>
           <li><a href="https://tabooking.ru/" target="_blank" rel="noopener">TABooking — модуль бронирования</a></li>
           <li><a href="https://tripadvance.ru/" target="_blank" rel="noopener">TripAdvance — управление туризмом</a></li>
           <li><a href="https://ta1chotel.ru/" target="_blank" rel="noopener">TA 1С:Отель — обучение и курсы</a></li>
@@ -1125,13 +1156,15 @@
         <h4>Контакты</h4>
         <ul class="footer-links">
           <li><a href="https://t.me/tarate_bot" target="_blank" rel="noopener">@tarate_bot в Telegram</a></li>
-          <li><a href="https://tasolution.ru" target="_blank" rel="noopener">tasolution.ru</a></li>
+          <li><a href="tel:+78612132513">+7 (861) 213-25-13</a></li>
+          <li><a href="mailto:info@point-a.ru">info@point-a.ru</a></li>
+          <li><a href="https://point-a.ru" target="_blank" rel="noopener">point-a.ru</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 Hotel Pricing Bot. TASolution</span>
-      <span>Сделано в Анапе 🌊</span>
+      <span>© 2026 ООО «Точка Автоматизации». Все права защищены.</span>
+      <span>Сделано в Анапе</span>
     </div>
   </div>
 </footer>
@@ -1139,7 +1172,7 @@
 <!-- Floating CTA -->
 <a href="https://t.me/tarate_bot" class="tg-float" target="_blank" rel="noopener" aria-label="Открыть бота в Telegram">
   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
-  Попробовать
+  <span class="tg-float-text">Попробовать</span>
 </a>
 
 <!-- Scroll to top -->
@@ -1161,7 +1194,10 @@
     navBtn.setAttribute('aria-expanded', open);
   });
   navLinks.querySelectorAll('a').forEach(a => {
-    a.addEventListener('click', () => navLinks.classList.remove('open'));
+    a.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      navBtn.setAttribute('aria-expanded', 'false');
+    });
   });
 
   // ===== Scroll reveal =====
@@ -1195,73 +1231,241 @@
   // ===== Smooth scroll for anchor links =====
   document.querySelectorAll('a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {
-      const target = document.querySelector(a.getAttribute('href'));
+      const href = a.getAttribute('href');
+      const target = href.length > 1 ? document.querySelector(href) : null;
       if (target) {
         e.preventDefault();
-        const offset = 70;
-        window.scrollTo({ top: target.offsetTop - offset, behavior: 'smooth' });
+        const offset = navbar.offsetHeight + 8;
+        window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - offset, behavior: 'smooth' });
       }
     });
   });
 </script>
 
-<script src="https://web3forms.com/client/script.js" async defer></script>
 <script>
-  async function handleContactForm(e) {
-    e.preventDefault();
-    const form = e.target;
-    const btn = form.querySelector('[type=submit]');
-    const name = document.getElementById('c-name').value.trim();
-    const contact = document.getElementById('c-contact').value.trim();
+  // ===== Заявка: отправка на приёмник основного сайта point-a.ru =====
+  // 1) при загрузке страницы берём у приёмника одноразовый пропуск (GET /api/form-token → {token, wait});
+  //    он начинает действовать через wait мс и живёт 2 часа;
+  // 2) заявку шлём POST /api/send-email (JSON). Если пропуск ещё «не отлежался» — ждём остаток;
+  //    если приёмник пропуск не принял (400 guard) — берём новый, ждём и повторяем один раз.
+  // Сторонних сервисов нет: данные формы уходят только на point-a.ru.
+  (function () {
+    'use strict';
 
-    if (!name || !contact) {
-      alert('Пожалуйста, заполните имя и контакт');
-      return;
-    }
+    var API = 'https://point-a.ru/api';
+    var TOPIC = 'Hotel Pricing Bot — заявка с лендинга hotelpricingbot.com';
+    var PHONE_TEXT = '+7 (861) 213-25-13';
+    var PHONE_HREF = 'tel:+78612132513';
+    var MAIL = 'info@point-a.ru';
+    var PASS_SPARE = 300;                    // запас к wait, мс
+    var PASS_MAX_AGE = 110 * 60 * 1000;      // пропуск живёт 2 часа — старше 110 минут не используем
 
-    const hcaptchaToken = form.querySelector('[name="h-captcha-response"]')?.value || '';
+    var form = document.getElementById('lead-form');
+    if (!form || !window.fetch || !window.Promise) return;
 
-    btn.textContent = 'Отправляем...';
-    btn.disabled = true;
+    var fieldset = form.querySelector('fieldset');
+    var button = form.querySelector('button[type="submit"]');
+    var errorBox = document.getElementById('lead-error');
+    var doneBox = document.getElementById('lead-done');
+    var buttonText = button.textContent;
+    var firstSeen = new Date().toISOString();
+    var pass = null;
+    var sending = false;
 
-    const data = {
-      access_key: '6e3594dc-a823-4272-bfeb-e755f4f83ccc',
-      subject: `Заявка с hotelpricingbot.com — ${name}`,
-      from_name: 'hotelpricingbot.com',
-      Имя: name,
-      'Телефон / Telegram': contact,
-      Комментарий: document.getElementById('c-message').value.trim(),
-      'h-captcha-response': hcaptchaToken,
+    var inputs = {
+      name: form.elements.name,
+      phone: form.elements.phone,
+      email: form.elements.email,
+      comment: form.elements.comment
     };
 
-    try {
-      const res = await fetch('https://api.web3forms.com/submit', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify(data),
-      });
-      const result = await res.json();
-
-      if (res.ok && result.success) {
-        btn.textContent = '✓ Заявка отправлена!';
-        btn.style.background = '#16a34a';
-        form.reset();
-        setTimeout(() => {
-          btn.textContent = 'Отправить заявку →';
-          btn.style.background = '';
-          btn.disabled = false;
-        }, 5000);
-      } else {
-        throw new Error(result.message || 'Ошибка сервера');
+    var rules = {
+      name: function (v) {
+        if (!v) return 'Укажите имя.';
+        return v.length > 120 ? 'Имя слишком длинное — до 120 знаков.' : '';
+      },
+      phone: function (v) {
+        if (!v) return 'Укажите телефон.';
+        var digits = v.replace(/\D/g, '').length;
+        if (v.length > 40 || !/^[+\d ().-]+$/.test(v) || digits < 10 || digits > 15) {
+          return 'Проверьте телефон: от 10 до 15 цифр, можно пробелы и знаки + ( ) . -';
+        }
+        return '';
+      },
+      email: function (v) {
+        if (!v) return 'Укажите электронную почту.';
+        return v.length > 120 || !/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(v) ? 'Проверьте адрес почты, например name@example.ru' : '';
+      },
+      comment: function (v) {
+        return v.length > 2000 ? 'Комментарий слишком длинный — до 2000 знаков.' : '';
       }
-    } catch (err) {
-      console.error('Form error:', err);
-      alert('Ошибка отправки: ' + err.message + '\nПозвоните нам: +7 (861) 213-23-13');
-      btn.textContent = 'Отправить заявку →';
-      btn.style.background = '';
-      btn.disabled = false;
+    };
+
+    function cut(value, max) {
+      return String(value == null ? '' : value).replace(/[\u0000-\u001f]+/g, ' ').trim().slice(0, max || 300);
     }
-  }
+
+    function read(name) {
+      var value = inputs[name].value.trim();
+      // в телефоне любые пробельные знаки (в том числе неразрывные из буфера обмена) — в обычный пробел
+      return name === 'phone' ? value.replace(/\s+/g, ' ') : value;
+    }
+
+    function setError(name, text) {
+      var box = document.getElementById('lead-' + name + '-error');
+      box.textContent = text;
+      box.hidden = !text;
+      if (text) inputs[name].setAttribute('aria-invalid', 'true');
+      else inputs[name].removeAttribute('aria-invalid');
+    }
+
+    function validate() {
+      var firstBad = null;
+      Object.keys(rules).forEach(function (name) {
+        var text = rules[name](read(name));
+        setError(name, text);
+        if (text && !firstBad) firstBad = inputs[name];
+      });
+      if (firstBad) firstBad.focus();
+      return !firstBad;
+    }
+
+    Object.keys(inputs).forEach(function (name) {
+      inputs[name].addEventListener('input', function () {
+        if (inputs[name].hasAttribute('aria-invalid')) setError(name, '');
+      });
+    });
+
+    function showFailure(lead) {
+      errorBox.textContent = '';
+      errorBox.appendChild(document.createTextNode(lead + ' Позвоните нам: '));
+      var tel = document.createElement('a');
+      tel.href = PHONE_HREF;
+      tel.textContent = PHONE_TEXT;
+      errorBox.appendChild(tel);
+      errorBox.appendChild(document.createTextNode(' или напишите на '));
+      var mail = document.createElement('a');
+      mail.href = 'mailto:' + MAIL;
+      mail.textContent = MAIL;
+      errorBox.appendChild(mail);
+      errorBox.hidden = false;
+    }
+
+    function wait(ms) {
+      return new Promise(function (resolve) { setTimeout(resolve, ms); });
+    }
+
+    // Пропуск: запрашивается заранее и хранится как обещание, чтобы не брать два сразу
+    function takePass() {
+      if (!pass) {
+        var request = fetch(API + '/form-token', { cache: 'no-store' })
+          .then(function (response) {
+            if (!response.ok) throw new Error('form-token ' + response.status);
+            return response.json();
+          })
+          .then(function (data) {
+            if (!data || typeof data.token !== 'string' || !data.token) throw new Error('form-token: нет пропуска');
+            var now = Date.now();
+            return { token: data.token, takenAt: now, readyAt: now + (Number(data.wait) || 3000) + PASS_SPARE };
+          });
+        pass = request;
+        request.catch(function () { if (pass === request) pass = null; });
+      }
+      return pass;
+    }
+
+    // Пропуск, готовый к отправке. fresh — взять новый; minWait — сколько велел выждать приёмник
+    function readyToken(fresh, minWait) {
+      if (fresh) pass = null;
+      return takePass().then(function (current) {
+        if (!fresh && Date.now() - current.takenAt > PASS_MAX_AGE) return readyToken(true, minWait);
+        pass = null;                                             // пропуск одноразовый
+        var readyAt = Math.max(current.readyAt, current.takenAt + (minWait || 0) + PASS_SPARE);
+        var left = readyAt - Date.now();
+        return left > 0 ? wait(left).then(function () { return current.token; }) : current.token;
+      });
+    }
+
+    function source() {
+      var data = { page: cut(location.href), landing: cut(location.href), referrer: cut(document.referrer) };
+      var params = new URLSearchParams(location.search);
+      ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(function (name) {
+        var value = cut(params.get(name));
+        if (value) data[name] = value;
+      });
+      data.first = firstSeen;
+      return data;
+    }
+
+    function post(body, token) {
+      body.guard = { token: token };
+      return fetch(API + '/send-email', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body)
+      }).then(function (response) {
+        return response.json().catch(function () { return {}; }).then(function (data) {
+          return { status: response.status, data: data || {} };
+        });
+      });
+    }
+
+    function send(body) {
+      return readyToken(false).then(function (token) { return post(body, token); }).then(function (result) {
+        if (result.status === 400 && result.data.error === 'guard') {
+          // пропуск не принят (рано, устарел, уже использован) — новый пропуск и одна повторная попытка
+          return readyToken(true, Number(result.data.wait) || 0).then(function (token) { return post(body, token); });
+        }
+        return result;
+      });
+    }
+
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      if (sending) return;
+      errorBox.hidden = true;
+      if (!validate()) return;
+
+      var body = {
+        client: { name: read('name'), phone: read('phone'), email: read('email'), comment: read('comment') },
+        product: { name: TOPIC, price: 0, count: 1 },
+        guard: { token: '' },
+        website: form.elements.website.value,
+        source: source()
+      };
+
+      sending = true;
+      button.disabled = true;
+      button.textContent = 'Отправляем…';
+
+      send(body).then(function (result) {
+        if (result.status === 200 && result.data.message === 'ok') return 'ok';
+        if (result.status === 429) return 'rate';
+        if (result.status === 400 && result.data.error === 'Bad request') return 'bad';   // данные не прошли проверку приёмника
+        return 'error';
+      }, function () {
+        return 'error';
+      }).then(function (outcome) {
+        sending = false;
+        button.disabled = false;
+        button.textContent = buttonText;
+        if (outcome === 'ok') {
+          form.reset();
+          form.hidden = true;
+          doneBox.hidden = false;
+          doneBox.focus();
+          return;
+        }
+        if (outcome === 'rate') showFailure('Слишком много заявок подряд — попробуйте через несколько минут.');
+        else if (outcome === 'bad') showFailure('Заявка не принята: проверьте имя, телефон и электронную почту.');
+        else showFailure('Не удалось отправить заявку.');
+        takePass().catch(function () {});                        // пропуск для следующей попытки
+      });
+    });
+
+    fieldset.disabled = false;                                   // форма включается только вместе со скриптом
+    takePass().catch(function () {});                            // пропуск — заранее, чтобы успел «отлежаться»
+  })();
 </script>
 <script>
 // Force autoplay on iOS Safari
