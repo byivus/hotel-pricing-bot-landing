@@ -28,12 +28,12 @@ Hotel Pricing Bot — это AI-powered Telegram-бот, который авто
 
 ## Планируемые интеграции
 
-- MAX мессенджер (бывший Mail.ru Агент)
+- Подключение других мессенджеров
 - Интеграция с PMS-системами
 
 ## Ссылки
 
-- [Главная страница](https://byivus.github.io/hotel-pricing-bot-landing/)
+- [Главная страница](https://hotelpricingbot.com/)
 - [Тестовый бот в Telegram](https://t.me/tarate_bot)
 - [Сайт компании TripAdvance](https://tripadvance.ru)
 - [Сайт компании Resolution](https://resolution.ru)
